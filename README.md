@@ -1,0 +1,2 @@
+# .github
+MangoStudios organization profile
